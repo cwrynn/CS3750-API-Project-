@@ -1,7 +1,7 @@
-import type { Game, GameDetails } from '../types/Game';
+import type { Game, GameDetails } from './Game';
 
 // get api key from .env
-const API_KEY = process.env.RAWG_API_KEY;
+const API_KEY = process.env.EXPO_PUBLIC_RAWG_API_KEY;
 const BASE_URL = 'https://api.rawg.io/api';
 
 // searches for games using RAWG APi and returns an array of game obects
