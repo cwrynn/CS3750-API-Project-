@@ -86,6 +86,16 @@ export default function GameDetailsScreen() {
         );
     }
 
+    if (response.error || !response.game) {
+        return (
+            <View style={styles.message}>
+                <Text accessibilityRole="alert">
+                    {response.error || 'Game details are unavailable.'}
+                </Text>
+            </View>
+        );
+    }
+
     const game = response.game;
 
     return (

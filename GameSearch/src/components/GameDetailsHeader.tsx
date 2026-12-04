@@ -10,8 +10,8 @@ export default function GameDetailsHeader({
     imageUrl,
 }: GameDetailsHeaderProps){
     return (
-        <view style={styles.container}>
-            <text style = {styles.title}>{name}</text>
+        <View style={styles.container}>
+            <Text style = {styles.title}>{name}</Text>
 
             {imageUrl ? (
                 <Image
@@ -23,7 +23,7 @@ export default function GameDetailsHeader({
             ) : (
                 <Text>No image available.</Text>
             )}
-        </view>
+        </View>
     );
 }
 

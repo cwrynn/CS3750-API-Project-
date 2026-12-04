@@ -55,7 +55,7 @@ export default function SearchResultsScreen() {
                     renderItem={({ item }) => (
                         <GameCard
                             game={item}
-                            onPress={() => router.push({ pathname: `/game-details`, params: { id: item.id.toString() } })}
+                            onPress={() => router.push({ pathname: '/gameDetails', params: { id: item.id.toString() } })}
                         />
                     )}
                 />

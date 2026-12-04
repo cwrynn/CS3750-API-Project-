@@ -1,5 +1,5 @@
 import { StyleSheet, Text, View} from 'react-native';
-import type { GameDetails } from '../types/Game';
+import type { GameDetails } from '../api/Game';
 
 type GameDetailsInfoProps = {
     game: GameDetails;
@@ -59,37 +59,6 @@ export default function GameDetailsInfo({
             label: 'Website',
             value: game.website || 'Not available',
         },
-        {
-            label: 'Genres',
-            value:
-            game.genres?.map((genre) => genre.name).join(', ') ||
-            'Not available',
-        },
-        {
-            label: 'Platforms',
-            value:
-            game.platforms
-                ?.map((item) => item.platform.name)
-                .join(', ') || 'Not available',
-        },
-        {
-            label: 'Developers',
-            value:
-            game.developers
-                ?.map((developer) => developer.name)
-                .join(', ') || 'Not available',
-        },
-        {
-            label: 'Publishers',
-            value:
-            game.publishers
-                ?.map((publisher) => publisher.name)
-                .join(', ') || 'Not available',
-        },
-        {
-            label: 'Website',
-            value: game.website || 'Not available',
-        },  
     ];
 
     return (

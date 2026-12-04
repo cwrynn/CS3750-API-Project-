@@ -10,7 +10,7 @@ export default function GameDescription({
     return (
         <View style={styles.container}>
             <Text style={styles.heading}>About this game</Text>
-            <Text> style = {styles.description}>
+            <Text style={styles.description}>
                 {description?.trim() || 'No description available.'}
             </Text>
         </View>
