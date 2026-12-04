@@ -2,13 +2,13 @@ import { StatusBar } from 'expo-status-bar';
 import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import SearchBar from '../components/SearchBar';
+import { router, useRouter } from 'expo-router';
 
 export default function App() {
-  const [submittedTitle, setSubmittedTitle] = useState('');
-
+  const router = useRouter();
+  // navigate to results screen
   function handleSearch(title: string) {
-    console.log('User searched for:', title);
-    setSubmittedTitle(title);
+    router.push({ pathname: '/results', params: { query: title } });
   }
 
   return (
@@ -16,7 +16,6 @@ export default function App() {
       <Text>Game Search App</Text>
       <Text>search by game title to find games you like!</Text>
       <SearchBar onSearch={handleSearch} />
-      {submittedTitle ? <Text>Submitted title: {submittedTitle}</Text> : null}
       <StatusBar style="auto" />
     </View>
   );
